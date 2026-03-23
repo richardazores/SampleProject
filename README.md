@@ -1,1 +1,1 @@
-# SampleProject
+# StrategicWealthConsultancy
